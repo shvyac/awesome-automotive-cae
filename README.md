@@ -41,21 +41,23 @@
 - [Elmer FEM](https://www.elmerfem.org) - Multiphysics FEM including structural, acoustics, and thermal.
 - [FEniCS](https://fenicsproject.org) - Python / C++ platform for solving PDEs by FEM.
 - [MOOSE](https://mooseframework.inl.gov) - Multiphysics object-oriented simulation environment.
+- [pyLife](https://github.com/boschresearch/pylife) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - Python library for structural fatigue and durability analysis (stress/strain-life, rainflow counting, Miner's rule, material models) developed by Bosch Research. ![GitHub stars](https://img.shields.io/github/stars/boschresearch/pylife?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/boschresearch/pylife?style=flat)
 
 ## NVH & Structural Dynamics
 
 - [SDyPy](https://github.com/sdypy) - Structural dynamics in Python (experimental modal analysis, FRF, UFF I/O).
 - Code_Aster and Elmer (above) support modal and harmonic response analysis.
 - [pyva](https://pyva.eu) - Python toolbox for vibroacoustics: FEM, statistical energy analysis (SEA), and hybrid FEM/SEA.
+- [pyFBS](https://gitlab.com/pyFBS/pyFBS) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - Python package for Frequency Based Substructuring (FBS) and Transfer Path Analysis (TPA) in experimental and hybrid structural dynamics.
 - [Bempp-cl](https://bempp.com) - Python boundary element library for acoustics (Helmholtz), electrostatics, and electromagnetics; includes acoustics tutorials. [Source](https://github.com/bempp/bempp-cl). ![GitHub stars](https://img.shields.io/github/stars/bempp/bempp-cl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F04%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/bempp/bempp-cl?style=flat)
-- <!-- TODO: transfer path analysis, order analysis (no mature open-source library found; results were mostly MATLAB / commercial) -->
+- <!-- TODO: order analysis (no mature open-source library found; results were mostly MATLAB / commercial) -->
 
 ## CFD & Aerodynamics
 
 - [OpenFOAM (openfoam.org)](https://openfoam.org) / [OpenFOAM (openfoam.com)](https://www.openfoam.com) - Open-source CFD toolbox; widely used for external vehicle aerodynamics.
 - [SU2](https://su2code.github.io) - Multiphysics CFD and design optimization suite.
-- [libAcoustics](https://github.com/unicfdlab/libAcoustics) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - OpenFOAM function-object library for far-field aeroacoustic noise (Curle and Ffowcs Williams-Hawkings analogies, CFD-BEM coupling); branches for OpenFOAM v2112 and later. ![GitHub stars](https://img.shields.io/github/stars/unicfdlab/libAcoustics?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2022%2F04%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/unicfdlab/libAcoustics?style=flat)
-- [XLB](https://github.com/Autodesk/XLB) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - Differentiable, GPU-accelerated 2D / 3D lattice Boltzmann library in Python (JAX, NVIDIA Warp, Neon backends) for flow simulation and physics-based ML (Apache-2.0). ![GitHub stars](https://img.shields.io/github/stars/Autodesk/XLB?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Autodesk/XLB?style=flat)
+- [libAcoustics](https://github.com/unicfdlab/libAcoustics) - OpenFOAM function-object library for far-field aeroacoustic noise (Curle and Ffowcs Williams-Hawkings analogies, CFD-BEM coupling); branches for OpenFOAM v2112 and later. ![GitHub stars](https://img.shields.io/github/stars/unicfdlab/libAcoustics?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2022%2F04%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/unicfdlab/libAcoustics?style=flat)
+- [XLB](https://github.com/Autodesk/XLB) - Differentiable, GPU-accelerated 2D / 3D lattice Boltzmann library in Python (JAX, NVIDIA Warp, Neon backends) for flow simulation and physics-based ML (Apache-2.0). ![GitHub stars](https://img.shields.io/github/stars/Autodesk/XLB?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Autodesk/XLB?style=flat)
 - <!-- TODO: thermal management, underhood -->
 
 ## Pre / Post-processing & Meshing
@@ -63,6 +65,7 @@
 - [Gmsh](https://gmsh.info) - Mesh generator with built-in CAD engine.
 - [SALOME](https://www.salome-platform.org) - Pre / post-processing platform, commonly paired with Code_Aster.
 - [ParaView](https://www.paraview.org) - Scientific visualization and post-processing.
+- [PrePoMax](https://prepomax.fs.um.si/) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - Open-source pre- and post-processor for the CalculiX FEM solver (GUI meshing, boundary conditions, and result visualization).
 - [FreeCAD](https://www.freecad.org) - Parametric 3D CAD with FEM workbench.
 - [meshio](https://github.com/nschloe/meshio) - Mesh file I/O across many formats. ![GitHub stars](https://img.shields.io/github/stars/nschloe/meshio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F01%2F31-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/nschloe/meshio?style=flat)
 - [PyVista](https://github.com/pyvista/pyvista) - Python interface to VTK for mesh analysis and plotting. ![GitHub stars](https://img.shields.io/github/stars/pyvista/pyvista?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pyvista/pyvista?style=flat)
@@ -78,6 +81,7 @@
 
 - [THUMS (Toyota)](https://www.toyota.co.jp/thums/) - Total Human Model for Safety; availability and license terms apply.
 - [VIVA+ Human Body Models](https://vivaplus.readthedocs.io/) - Open FE human body models (average female and male, seated and standing) under LGPL v3; hosted on the [OpenVT platform](https://openvt.eu).
+- [Dynasaur](https://gitlab.com/VSI-TUGraz/Dynasaur) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - Open-source Python tool (TU Graz) for post-processing FE human body model (HBM) and ATD crash simulation outputs and calculating injury criteria.
 - <!-- TODO: open dummy (ATD) models -->
 
 ## Optimization & MDO
@@ -87,8 +91,8 @@
 - [Optuna](https://optuna.org) - Hyperparameter / black-box optimization framework.
 - [Swan (CIMNE)](https://github.com/SwanLab/Swan) - Topology optimization software in MATLAB for 2D / 3D problems with density or level-set design variables. ![GitHub stars](https://img.shields.io/github/stars/SwanLab/Swan?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/SwanLab/Swan?style=flat)
 - [TopOpt (Python)](https://github.com/zfergus/topopt/) - Python library for density-based topology optimization (SIMP, MMA); early-stage. ![GitHub stars](https://img.shields.io/github/stars/zfergus/topopt?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/zfergus/topopt?style=flat)
-- [TopOpt.jl](https://github.com/JuliaTopOpt/TopOpt.jl) - Topology optimization package in Julia: truss and continuum domains, differentiable functions, interactive visualization. ![GitHub stars](https://img.shields.io/github/stars/JuliaTopOpt/TopOpt.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F19-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/JuliaTopOpt/TopOpt.jl?style=flat)
-- [GridapTopOpt.jl](https://github.com/zjwegert/GridapTopOpt.jl) - Scalable Julia toolbox for level-set topology optimization (distributed computing, automatic differentiation). ![GitHub stars](https://img.shields.io/github/stars/zjwegert/GridapTopOpt.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/zjwegert/GridapTopOpt.jl?style=flat)
+- [TopOpt.jl](https://github.com/JuliaTopOpt/TopOpt.jl) - Topology optimization package in Julia: truss and continuum domains, differentiable functions, interactive visualization. ![GitHub stars](https://img.shields.io/github/stars/JuliaTopOpt/TopOpt.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/JuliaTopOpt/TopOpt.jl?style=flat)
+- [GridapTopOpt.jl](https://github.com/zjwegert/GridapTopOpt.jl) - Scalable Julia toolbox for level-set topology optimization (distributed computing, automatic differentiation). ![GitHub stars](https://img.shields.io/github/stars/zjwegert/GridapTopOpt.jl?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/zjwegert/GridapTopOpt.jl?style=flat)
 - [FEniCS 55-line topology optimization](https://arxiv.org/abs/2012.08208) - Compact FEniCS implementation for 2D / 3D SIMP, with code.
 - [FEniCS TopOpt Foam](https://github.com/diego-hayashi/fenics_topopt_foam) - Fluid topology optimization coupling OpenFOAM and FEniCS/dolfin-adjoint (relevant to thermal / flow-path design). ![GitHub stars](https://img.shields.io/github/stars/diego-hayashi/fenics_topopt_foam?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F08%2F19-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/diego-hayashi/fenics_topopt_foam?style=flat)
 
@@ -99,17 +103,20 @@
 - [CarCrashNet](https://github.com/Mohamedelrefaie/CarCrashNet) - Open benchmark for data-driven structural crash simulation: 14,000+ bumper-beam impacts and 825 full-vehicle crashes (Neon, Yaris, Silverado), generated with an OpenRadioss workflow (OpenRadioss is now continued as OpenCourant). ![GitHub stars](https://img.shields.io/github/stars/Mohamedelrefaie/CarCrashNet?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Mohamedelrefaie/CarCrashNet?style=flat)
 - [SHIFT-Crash](https://huggingface.co/datasets/luminary-shift/SHIFT-Crash) - 5,000+ frontal crash simulations of a parametrically morphed 2010 Toyota Yaris (CC-BY-NC-4.0; access requires agreeing to share contact info).
 - [DrivAerNet / DrivAerNet++](https://github.com/Mohamedelrefaie/DrivAerNet) - 8,000 car designs with CFD results for aerodynamic ML (NeurIPS 2024); about 39 TB, data license CC BY-NC 4.0 (non-commercial), code under MIT. ![GitHub stars](https://img.shields.io/github/stars/Mohamedelrefaie/DrivAerNet?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Mohamedelrefaie/DrivAerNet?style=flat)
-- [DrivAerML](https://huggingface.co/datasets/neashton/drivaerml) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - High-fidelity scale-resolving CFD (OpenFOAM) of 500 morphed DrivAer notchback variants (484 public runs, about 31 TB) for road-car aerodynamics ML; CC BY-SA 4.0.
-- <!-- TODO: reduced-order models, occupant / pedestrian ML datasets -->
+- [DrivAerML](https://huggingface.co/datasets/neashton/drivaerml) - High-fidelity scale-resolving CFD (OpenFOAM) of 500 morphed DrivAer notchback variants (484 public runs, about 31 TB) for road-car aerodynamics ML; CC BY-SA 4.0.
+- [AhmedML](https://huggingface.co/datasets/neashton/ahmedml) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - High-fidelity CFD dataset of 500 geometric variations of the Ahmed car body for bluff-body aerodynamics ML (CC BY-SA 4.0).
+- [WindsorML](https://huggingface.co/datasets/neashton/windsorml) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - High-fidelity GPU-native wall-modeled CFD dataset of 355 geometric variants of the Windsor body for external automotive aerodynamics ML (CC BY-SA 4.0).
+- [PyDMD](https://github.com/PyDMD/PyDMD) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - Python library for Dynamic Mode Decomposition (DMD) and data-driven reduced-order modeling of fluid and structural dynamics. ![GitHub stars](https://img.shields.io/github/stars/PyDMD/PyDMD?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F08%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/PyDMD/PyDMD?style=flat)
+- <!-- TODO: occupant / pedestrian ML datasets -->
 
 ## Vehicle Dynamics, EV & System Simulation
 
 - [OpenModelica](https://openmodelica.org) - Open-source Modelica environment for system-level simulation.
 - [PyBaMM](https://pybamm.org) - Battery modelling in Python.
 - [CARLA](https://carla.org) - Open-source driving simulator.
-- [esmini](https://github.com/esmini/esmini) - OpenSCENARIO player. ![GitHub stars](https://img.shields.io/github/stars/esmini/esmini?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/esmini/esmini?style=flat)
+- [esmini](https://github.com/esmini/esmini) - OpenSCENARIO player. ![GitHub stars](https://img.shields.io/github/stars/esmini/esmini?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/esmini/esmini?style=flat)
 - [CommonRoad](https://commonroad.in.tum.de) - Benchmarks for motion planning of vehicles.
-- [Project Chrono](https://github.com/projectchrono/chrono) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - C++ multibody and multiphysics dynamics library (BSD-3-Clause); the Chrono::Vehicle module models wheeled and tracked vehicles, tires, suspensions, and terrain. ![GitHub stars](https://img.shields.io/github/stars/projectchrono/chrono?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/projectchrono/chrono?style=flat)
+- [Project Chrono](https://github.com/projectchrono/chrono) - C++ multibody and multiphysics dynamics library (BSD-3-Clause); the Chrono::Vehicle module models wheeled and tracked vehicles, tires, suspensions, and terrain. ![GitHub stars](https://img.shields.io/github/stars/projectchrono/chrono?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/projectchrono/chrono?style=flat)
 
 ## Powertrain & Engine Dynamics
 
@@ -144,6 +151,7 @@ Listed only to show common industry tooling; not endorsements.
 
 - [JSAE (自動車技術会)](https://www.jsae.or.jp) - Society of Automotive Engineers of Japan.
 - [FrontISTR](https://www.frontistr.com) - Japan-developed open-source large-scale parallel structural solver (static / dynamic, eigenvalue, frequency response, heat conduction), maintained by FrontISTR Commons; v6.0 released Oct 2026.
+- [OpenCAE Society of Japan (オープンCAE学会)](https://www.opencae.or.jp/) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - Japanese open-source CAE community hosting annual symposiums, study groups, and Japanese-language resources for OpenFOAM, CalculiX, Code_Aster, and FrontISTR.
 - <!-- TODO: JP-language resources, community events, domestic open-data -->
 
 ## Related Lists
@@ -193,7 +201,7 @@ Every entry that points to a GitHub repository carries [shields.io](https://shie
 
 - Replace `OWNER/REPO` with the repository path. Stars and last-commit badges refresh automatically.
 - **The release badge is static**: it shows the `published_at` date (UTC, YYYY/MM/DD) of the latest GitHub release and is rewritten at every refresh. If the repository has no published release, leave the release badge out and keep only stars and last commit.
-- Entries added in the latest refresh carry a ![New](https://img.shields.io/badge/-NEW-red?style=flat) badge right after the entry name; it is removed at the next refresh.
+- Entries added in the latest refresh carry a badge right after the entry name; it is removed at the next refresh.
 - **shvyac's awesome lists** entries are the exception: link and stars badge only, no description.
 - Use the repository root, not a subdirectory link. Entries that only link to a subdirectory of a repository listed elsewhere get no badges.
 - Entries not hosted on GitHub (project sites, other dataset hosts, papers, forums), organization-only links, and the Commercial Reference section get no badges.
