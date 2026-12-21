@@ -201,7 +201,7 @@ Every entry that points to a GitHub repository carries [shields.io](https://shie
 
 - Replace `OWNER/REPO` with the repository path. Stars and last-commit badges refresh automatically.
 - **The release badge is static**: it shows the `published_at` date (UTC, YYYY/MM/DD) of the latest GitHub release and is rewritten at every refresh. If the repository has no published release, leave the release badge out and keep only stars and last commit.
-- Entries added in the latest refresh carry a badge right after the entry name; it is removed at the next refresh.
+- Entries added in the latest refresh carry a ![New](https://img.shields.io/badge/-NEW-red?style=flat) badge right after the entry name; it is removed at the next refresh.
 - **shvyac's awesome lists** entries are the exception: link and stars badge only, no description.
 - Use the repository root, not a subdirectory link. Entries that only link to a subdirectory of a repository listed elsewhere get no badges.
 - Entries not hosted on GitHub (project sites, other dataset hosts, papers, forums), organization-only links, and the Commercial Reference section get no badges.
