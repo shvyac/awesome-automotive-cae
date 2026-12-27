@@ -193,14 +193,14 @@ Pull requests welcome. Please:
 
 ### Update Rule
 
-Every entry that points to a GitHub repository carries [shields.io](https://shields.io) badges at the end of its line, in this order: stars, release date, last commit.
+Every entry that points to a GitHub repository carries a single [shvyac/b](https://github.com/shvyac/b) badge at the end of its line, showing stars, release date, and last commit.
 
 ```markdown
 ![](https://shvyac.github.io/b/OWNER/REPO.svg)
 ```
 
-- Replace `OWNER/REPO` with the repository path. Stars and last-commit badges refresh automatically.
-- **The release badge is static**: it shows the `published_at` date (UTC, YYYY/MM/DD) of the latest GitHub release and is rewritten at every refresh. If the repository has no published release, leave the release badge out and keep only stars and last commit.
+- Replace `OWNER/REPO` with the repository path. If the repository is not yet registered, append `OWNER/REPO` to [shvyac/b repos.txt](https://github.com/shvyac/b/blob/main/repos.txt), matching the case used in the README.
+- The badge refreshes daily and shows the latest release date (UTC, YYYY/MM/DD). If the repository has no published release, the badge shows only stars and last commit.
 - Entries added in the latest refresh carry a ![](https://shvyac.github.io/b/new.svg) badge right after the entry name; it is removed at the next refresh.
 - **shvyac's awesome lists** entries are the exception: link and stars badge only, no description.
 - Use the repository root, not a subdirectory link. Entries that only link to a subdirectory of a repository listed elsewhere get no badges.
